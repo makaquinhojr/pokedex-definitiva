@@ -65,6 +65,12 @@ export type PokemonListItem = {
   id: number;
   name: string;
   sprite: string;
+  types: string[];
+};
+
+export type PokemonMove = {
+  name: string;
+  level: number;
 };
 
 export type PokemonDetail = {
@@ -72,9 +78,12 @@ export type PokemonDetail = {
   name: string;
   height: number;
   weight: number;
+  baseExperience: number;
   types: string[];
   abilities: { name: string; hidden: boolean }[];
   stats: { name: string; value: number }[];
+  moves: PokemonMove[];
+  heldItems: string[];
   sprites: {
     artwork: string;
     front: string;
@@ -83,4 +92,10 @@ export type PokemonDetail = {
   };
   cries?: string;
   speciesUrl: string;
+};
+
+export type CatalogItem = {
+  id: number;
+  name: string;
+  sprite: string;
 };
