@@ -7,7 +7,7 @@ const types = Object.keys(TYPE_LABELS);
 export default function TiposPage() {
   return (
     <main className="mx-auto w-full max-w-6xl flex-1 overflow-x-auto px-4 py-8">
-      <h1 className="text-3xl font-black text-white">Tabla de tipos</h1>
+      <h1 className="text-3xl font-black tracking-tight text-white">Tabla de tipos</h1>
       <p className="mt-2 max-w-2xl text-sm text-white/60">
         Filas = tipo atacante. Columnas = tipo defensor. 2 super efectivo, ½
         poco efectivo, 0 inmune.

@@ -56,7 +56,7 @@ export default async function PokemonPage({
 
   return (
     <main className="mx-auto w-full max-w-5xl flex-1 px-4 py-8">
-      <Link href="/" className="text-sm text-orange-300/90 hover:text-orange-200">
+      <Link href="/pokedex" className="text-sm text-white/50 hover:text-white">
         ← Volver a la Pokédex
       </Link>
 
